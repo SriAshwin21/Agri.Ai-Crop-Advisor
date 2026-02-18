@@ -1,0 +1,8 @@
+{
+  "name": "Copy of AI Crop Advisor",
+  "description": "A professional-grade agricultural intelligence tool for farmers providing disease detection, market analysis, and farming strategy using advanced Gemini models.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
